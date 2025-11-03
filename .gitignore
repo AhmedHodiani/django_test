@@ -1,0 +1,44 @@
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+staticfiles/
+
+# Environment
+.env
+.env.*
+*.venv
+venv/
+ENV/
+env/
+.venv/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Migrations (optional — keep if you want to reset often)
+# */migrations/
+# !*/migrations/__init__.py
+
+# Coverage / testing
+htmlcov/
+.coverage
+.tox/
+.nox/
+pytest_cache/
+
+# Build
+build/
+dist/
+*.egg-info/
+*.pyc
+*/*.pyc
