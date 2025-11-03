@@ -16,10 +16,15 @@ Including another URLconf
 """
 
 from django.contrib import admin
-from django.urls import path
-from app.views import ping
+from django.urls import path, include
+from rest_framework.routers import DefaultRouter
+from app.views import ping, FilesViewSet
+
+router = DefaultRouter()
+router.register(r'files', FilesViewSet, basename='files')
 
 urlpatterns = [
     path("admin/", admin.site.urls),
     path("api/ping", ping, name="ping"),
+    path("api/", include(router.urls)),
 ]
